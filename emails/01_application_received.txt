@@ -1,0 +1,15 @@
+Subject: Application received — JAVA1KIND Business Launch
+From: JAVA1KIND Business Launch (console mode — not sent)
+To: {{email}}
+
+Hello {{name}},
+
+Thank you for applying for the JAVA1KIND Business Launch program for {{business_name}}. We have received your application and will review whether your project qualifies for the Starter package ($49/month, 12-month initial agreement, $0 upfront development).
+
+Next step: we will contact you at {{email}} if we need additional information or with your review outcome.
+
+— JAVA1KIND Business Launch
+
+--
+Merge fields: {{name}}, {{business_name}}, {{email}}, {{status}} plus per-template fields named in the body.
+Copyright © Devin B. Royal. All Rights Reserved.

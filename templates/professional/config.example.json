@@ -1,0 +1,16 @@
+{
+  "business_name": "Example Professional Services Business",
+  "primary_color": "#37474f",
+  "accent_color": "#f5a623",
+  "logo_path": "logo.png",
+  "services": [
+    "Service One",
+    "Service Two",
+    "Service Three"
+  ],
+  "about": "A local professional services business.",
+  "phone": "(555) 010-0100",
+  "email": "hello@example.com",
+  "service_area": "Your City",
+  "year": "2026"
+}

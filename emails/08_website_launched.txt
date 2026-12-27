@@ -1,0 +1,15 @@
+Subject: Your website is live — {{business_name}}
+From: JAVA1KIND Business Launch (console mode — not sent)
+To: {{email}}
+
+Hello {{name}},
+
+Your website is live: {{site_url}}
+
+Your $49/month managed hosting, maintenance, and monitoring are active. Support requests can be sent by replying to this email.
+
+— JAVA1KIND Business Launch
+
+--
+Merge fields: {{name}}, {{business_name}}, {{email}}, {{status}} plus per-template fields named in the body.
+Copyright © Devin B. Royal. All Rights Reserved.

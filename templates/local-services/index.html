@@ -1,0 +1,29 @@
+<!--
+Copyright © Devin B. Royal. All Rights Reserved.
+Template: local-services — JAVA1KIND Business Launch customer website template.
+Branding variables are replaced by factory/generate.py from a JSON config.
+-->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{business_name}} — Local Services</title>
+<meta name="description" content="{{business_name}}: Trusted local services for your community. {{service_area}}">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header><strong>{{business_name}}</strong>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero"><img src="{{logo_path}}" alt="{{business_name}} logo" width="160">
+<h1>{{business_name}}</h1><p>Trusted local services for your community.</p>
+<p><a class="btn" href="#contact">Contact Us</a></p></div>
+<section id="services"><h2>Services</h2><ul>{{services_list}}</ul></section>
+<section id="about"><h2>About</h2><p>{{about}}</p></section>
+<section id="contact"><h2>Contact</h2>
+<p>Phone: {{phone}}<br>Email: {{email}}<br>Area: {{service_area}}</p>
+<form method="post" action="#"><label>Name <input name="name" required></label>
+<label>Email <input name="email" type="email" required></label>
+<label>Message <textarea name="message" required></textarea></label>
+<button type="submit">Send</button></form></section>
+</main><footer><p>© {{year}} {{business_name}}. All rights reserved.</p></footer>
+</body></html>
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

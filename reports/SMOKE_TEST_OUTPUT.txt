@@ -1,0 +1,21 @@
+PASS health endpoint
+PASS landing page served
+PASS admin leads requires auth (401)
+PASS application creates lead (201) {'ok': True, 'lead_id': 1, 'status': 'LEAD'}
+PASS invalid application rejected (422)
+PASS admin login
+PASS admin lists leads
+PASS transition -> QUALIFIED
+PASS transition -> APPROVED
+PASS transition -> DEVELOPMENT
+PASS transition -> CUSTOMER_REVIEW
+PASS transition -> PAYMENT_AUTHORIZED
+PASS activation blocked before payment (422)
+PASS signed webhook accepted {'received': True, 'duplicate': False, 'result': 'payment_recorded'}
+PASS duplicate webhook idempotent
+PASS invalid webhook signature rejected (400)
+PASS activation after payment
+PASS dashboard MRR $49 / collected $49 {'total_leads': 1, 'qualified': 0, 'approved': 0, 'active_subscriptions': 1, 'by_status': {'LEAD': 0, 'QUALIFIED': 0, 'APPROVED': 0, 'DEVELOPMENT': 0, 'CUSTOMER_REVIEW': 0, 'PAYMENT_AUTHORIZED': 0, 'A
+PASS monitor parses local site as up
+
+SMOKE RESULT: ALL PASS

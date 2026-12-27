@@ -1,0 +1,11 @@
+https://java1kind.xyz: up=True http=200 cert_days=None err=None
+https://www.java1kind.xyz: up=True http=200 cert_days=None err=None
+wrote /home/hatch/workspace/business-launch/monitoring/status.json
+
+=== PRODUCTION LAUNCH MONITOR 2026-10-27 (post-deploy) ===
+https://java1kind.xyz: up=True http=200 cert_days=None err=None
+https://java1kind.xyz/business-launch: up=True http=200 cert_days=None err=None
+https://apply.java1kind.xyz/health: up=True http=200 cert_days=None err=None
+wrote /home/hatch/workspace/business-launch/monitoring/status.json
+Note: cert expiry (cert_days) unverifiable from this VM (egress proxy TLS interception).
+Intermittent urllib RemoteDisconnected errors were observed on isolated single attempts from this VM and did not reproduce on retry or via curl - single-vantage proxy artifact, both URLs verified up/200 repeatedly.

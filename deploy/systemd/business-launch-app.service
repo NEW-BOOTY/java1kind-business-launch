@@ -1,0 +1,16 @@
+# JAVA1KIND Business Launch — ops app (form endpoint + admin API)
+# Copyright © Devin B. Royal. All Rights Reserved.
+[Unit]
+Description=JAVA1KIND Business Launch ops app (127.0.0.1:8787)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/business-launch
+EnvironmentFile=/home/hatch/workspace/business-launch/.env.production
+ExecStart=/usr/bin/python3 /home/hatch/workspace/business-launch/app/server.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

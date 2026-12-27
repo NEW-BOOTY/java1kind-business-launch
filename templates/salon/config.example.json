@@ -1,0 +1,16 @@
+{
+  "business_name": "Example Beauty Salon Business",
+  "primary_color": "#8e24aa",
+  "accent_color": "#f5a623",
+  "logo_path": "logo.png",
+  "services": [
+    "Service One",
+    "Service Two",
+    "Service Three"
+  ],
+  "about": "A local beauty salon business.",
+  "phone": "(555) 010-0100",
+  "email": "hello@example.com",
+  "service_area": "Your City",
+  "year": "2026"
+}

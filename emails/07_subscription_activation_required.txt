@@ -1,0 +1,15 @@
+Subject: Activate your subscription — {{business_name}}
+From: JAVA1KIND Business Launch (console mode — not sent)
+To: {{email}}
+
+Hello {{name}},
+
+Your website for {{business_name}} is approved. To launch, please accept the Managed Website Service Agreement and authorize your $49/month subscription through the secure Stripe checkout link: {{checkout_url}}
+
+Terms reminder: 12-month initial agreement, $588 total first-year subscription commitment, first payment due at launch. Your website goes live after the first payment succeeds.
+
+— JAVA1KIND Business Launch
+
+--
+Merge fields: {{name}}, {{business_name}}, {{email}}, {{status}} plus per-template fields named in the body.
+Copyright © Devin B. Royal. All Rights Reserved.

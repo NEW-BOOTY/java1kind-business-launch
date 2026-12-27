@@ -1,0 +1,20 @@
+# JAVA1KIND Business Launch — cloudflared tunnel "business-launch"
+# apply.java1kind.xyz -> http://127.0.0.1:8787 (ingress set via Cloudflare API)
+# Copyright © Devin B. Royal. All Rights Reserved.
+[Unit]
+Description=JAVA1KIND Business Launch Cloudflare tunnel (apply.java1kind.xyz)
+After=network.target business-launch-app.service
+Wants=business-launch-app.service
+
+[Service]
+Type=simple
+ExecStartPre=/home/hatch/workspace/business-launch/deploy/ensure-helpers.sh
+ExecStart=/home/hatch/workspace/business-launch/deploy/run-tunnel.sh
+# Restart=always (not on-failure): the recurring kills are clean SIGTERM
+# exits (Result=success), which on-failure never restarts — that left
+# apply.java1kind.xyz down until the next 15-min watchdog run.
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

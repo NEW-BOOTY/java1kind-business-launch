@@ -1,0 +1,15 @@
+Subject: Payment failed — action required
+From: JAVA1KIND Business Launch (console mode — not sent)
+To: {{email}}
+
+Hello {{name}},
+
+We could not collect the $49 subscription payment for {{business_name}}. Please update your payment method through the secure billing portal: {{billing_portal_url}}
+
+If payment is not resolved, service may be suspended in accordance with your agreement.
+
+— JAVA1KIND Business Launch
+
+--
+Merge fields: {{name}}, {{business_name}}, {{email}}, {{status}} plus per-template fields named in the body.
+Copyright © Devin B. Royal. All Rights Reserved.

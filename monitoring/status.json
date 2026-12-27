@@ -1,0 +1,32 @@
+{
+  "generated_at": 1793128452.638902,
+  "checks": [
+    {
+      "url": "https://java1kind.xyz",
+      "up": true,
+      "http_status": 200,
+      "cert_days_left": null,
+      "cert_note": "cert check unavailable: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1000)",
+      "error": null,
+      "checked_at": 1793128451.2192204
+    },
+    {
+      "url": "https://java1kind.xyz/business-launch",
+      "up": true,
+      "http_status": 200,
+      "cert_days_left": null,
+      "cert_note": "cert check unavailable: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1000)",
+      "error": null,
+      "checked_at": 1793128451.757232
+    },
+    {
+      "url": "https://apply.java1kind.xyz/health",
+      "up": true,
+      "http_status": 200,
+      "cert_days_left": null,
+      "cert_note": "cert check unavailable: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1000)",
+      "error": null,
+      "checked_at": 1793128452.102024
+    }
+  ]
+}
